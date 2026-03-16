@@ -53,4 +53,4 @@ Strategic, transparent, and ethical approach.
 Open to Growth Manager, Market Expansion, or Online Reputation
 Manager opportunities across Europe. Let's connect!
 
-Visit my website to learn more about my services, connect with me on [LinkedIn]([url](https://www.linkedin.com/in/tiziano-chiaromonte-online-reputation-growth-manager/)).
+Visit my website to learn more about my services, connect with me on LinkedIn: https://www.linkedin.com/in/tiziano-chiaromonte-online-reputation-growth-manager/
